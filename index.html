@@ -4,12 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Mike Murillo | Teaching Portfolio</title>
+  <title>Mike Murillo | Kindergarten &amp; Primary Teaching Portfolio</title>
 
   <meta
     name="description"
-    content="Mike Murillo's teaching portfolio for early years, kindergarten, primary, early literacy, EAL/ESL, and inquiry-based learning."
+    content="Mike Murillo is a US-credentialed kindergarten and primary educator with over 10 years of teaching experience in China and Indonesia, returning to China for Spring 2027."
   />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mike Murillo | Kindergarten &amp; Primary Teaching Portfolio" />
+  <meta property="og:description" content="US-credentialed educator with over 10 years of teaching experience in China and Indonesia. Spring 2027 teaching opportunities." />
+  <meta property="og:url" content="https://mikemurillo-education.github.io/" />
+  <meta property="og:image" content="https://mikemurillo-education.github.io/assets/headshot.jpg" />
 
   <style>
     :root {
@@ -268,10 +274,64 @@
         padding: 24px;
       }
     }
+  
+    .credential-line { color: var(--accent-dark); font-weight: 700; margin: 18px 0 4px; }
+    .availability, .muted { color: var(--muted); }
+    .availability { margin: 0; font-size: .98rem; }
+    .hero-content { min-width: 0; }
+    .highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 20px 12px; text-align: center; }
+    .highlights div { padding: 4px 10px; }
+    .highlights div + div { border-left: 1px solid var(--border); }
+    .highlights strong { display: block; font-size: clamp(1.4rem, 3vw, 2rem); color: var(--accent); line-height: 1.2; }
+    .highlights span { display: block; font-size: .9rem; margin-top: 5px; }
+    .qualification-grid, .practice-grid, .results-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .detail-card { border: 1px solid var(--border); border-radius: 10px; padding: 18px; }
+    .detail-card h3, .timeline h3 { font-size: 1.05rem; margin: 0 0 6px; line-height: 1.35; }
+    .detail-card p, .timeline p { margin: 0; }
+    .detail-card p + p { margin-top: 5px; }
+    .detail-card .muted { font-size: .9rem; }
+    .featured { border: 1px solid #b5d0d4; }
+    .featured h2 { margin-bottom: 4px; }
+    .featured .muted { margin-top: 0; }
+    .result { background: #eef5f5; padding: 16px; border-radius: 10px; }
+    .result span { display: block; font-size: .92rem; }
+    .result strong { display: block; color: var(--accent); font-size: clamp(1.5rem, 4vw, 2.3rem); line-height: 1.35; margin: 4px 0; }
+    .assessment-chart { max-width: 590px; margin: 18px auto 14px; }
+    .assessment-chart svg { display: block; width: 100%; height: auto; }
+    .assessment-chart figcaption { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; font-size: .85rem; color: #465254; }
+    .legend::before { content: ""; width: 22px; display: inline-block; vertical-align: middle; margin-right: 6px; border-top: 3px solid #005f73; }
+    .legend.recognition::before { border-top: 3px dashed #a65f28; }
+    .small-note { font-size: .85rem; color: var(--muted); }
+    .timeline { list-style: none; margin: 20px 0 0; padding: 0; }
+    .timeline li { display: grid; grid-template-columns: 112px 1fr; gap: 16px; padding: 12px 0; border-top: 1px solid var(--border); }
+    .timeline .date { font-weight: 700; color: var(--accent); font-size: .95rem; }
+    .timeline p { color: var(--muted); font-size: .95rem; }
+    .privacy { box-shadow: none; background: transparent; padding: 12px 4px; font-size: .9rem; color: var(--muted); }
+    .privacy h2 { font-size: 1.05rem; }
+    section[id] { scroll-margin-top: 95px; }
+    a:focus-visible { outline: 3px solid #a65f28; outline-offset: 4px; }
+    .skip-link { position: absolute; top: -100px; left: 10px; background: #fff; padding: 10px; z-index: 1100; }
+    .skip-link:focus { top: 8px; }
+    @media (max-width: 760px) {
+      .highlights { padding: 16px 6px; }
+      .highlights span { font-size: .78rem; }
+      .highlights div { padding: 4px 6px; }
+      section[id] { scroll-margin-top: 140px; }
+      .qualification-grid, .practice-grid { gap: 12px; }
+      .hero-actions .button { font-size: .95rem; }
+    }
+    @media (max-width: 480px) {
+      .qualification-grid, .practice-grid, .results-grid { grid-template-columns: 1fr; }
+      .timeline li { grid-template-columns: 1fr; gap: 4px; }
+      .detail-card { padding: 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
   </style>
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
   <nav class="site-nav" aria-label="Main navigation">
     <div class="nav-inner">
       <div class="brand">
@@ -280,7 +340,7 @@
       </div>
 
       <div class="nav-links">
-        <a class="active" href="index.html">Home</a>
+        <a class="active" href="index.html" aria-current="page">Home</a>
         <a href="evidence.html">Evidence of Practice</a>
         <a href="#resume">Resume</a>
         <a href="#contact">Contact</a>
@@ -288,206 +348,148 @@
     </div>
   </nav>
 
-  <main class="page-wrap">
+  <main class="page-wrap" id="main">
     <header class="hero">
       <div class="hero-content">
-        <p class="eyebrow">Early Years • Primary • EAL/ESL • Early Literacy</p>
-
+        <p class="eyebrow">Kindergarten &amp; Primary Educator</p>
         <h1>Mike Murillo</h1>
-
-        <p class="hero-text">
-          Kindergarten and primary educator supporting young multilingual learners
-          through early literacy, phonics, structured routines, inquiry, and warm
-          classroom relationships.
-        </p>
-
+        <p class="hero-text">US-credentialed teacher with over 10 years of teaching experience in China and Indonesia, including kindergarten homeroom and Grades 1–2 inquiry-based teaching.</p>
+        <p class="credential-line">Washington, DC Standard Teaching Credential · Early Childhood (PreK–3)</p>
+        <p class="availability">Chicago, USA · Returning to China for Spring 2027</p>
         <div class="hero-actions">
-          <a class="button" href="evidence.html">View Evidence of Practice</a>
-
-          <a
-            class="button secondary"
-            href="Michael_Murillo_China_Primary_Resume_2027.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            View Resume
-          </a>
-
-          <a class="button secondary" href="mailto:mikemurillo.edu@icloud.com">
-            Contact Me
-          </a>
+          <a class="button" href="Michael_Murillo_China_Primary_Resume_2027.pdf" target="_blank" rel="noopener noreferrer">View Resume (PDF)</a>
+          <a class="button secondary" href="evidence.html">Teaching Evidence</a>
+          <a class="button secondary" href="#contact">Contact Me</a>
         </div>
       </div>
-
       <div class="hero-image-wrapper">
-        <img
-          src="assets/headshot.jpg"
-          alt="Professional headshot of Mike Murillo"
-          class="hero-headshot"
-        />
+        <img src="assets/headshot.jpg" alt="Professional headshot of Mike Murillo" class="hero-headshot" width="220" height="220" />
       </div>
     </header>
 
+    <section class="highlights" aria-label="Professional highlights">
+      <div><strong>10+</strong><span>Years teaching</span></div>
+      <div><strong>PreK–3</strong><span>US teaching credential</span></div>
+      <div><strong>PreK–G2</strong><span>Recent classroom experience</span></div>
+    </section>
+
     <section id="about">
       <h2>About Me</h2>
+      <p>Hi, I’m Mike! I’m originally from Chicago and have spent more than a decade living and teaching in Asia, mostly in China. What started as an opportunity to teach abroad turned into a rewarding career that I genuinely love.</p>
+      <p>One of my favorite things about teaching young learners is that no two days are quite the same. I enjoy their curiosity, their wonderfully unexpected questions, and those little moments when something finally clicks. I like a classroom where we can laugh, get a little silly, and still accomplish a lot.</p>
+      <p>My background in psychology and coaching has shaped the way I work with children. I'm interested in understanding how each child learns, what motivates them, and how I can help them become more confident and independent.</p>
+      <p>Outside the classroom, I love traveling, exploring different cultures, cooking, spending time outdoors, and cheering on my Chicago sports teams (even when they make it difficult!).</p>
+      <p>I consider myself a lifelong learner, and living and teaching abroad has certainly given me plenty of opportunities to be one.</p>
+    </section>
 
-      <p>
-        Hi, I’m Mike Murillo, an early years and primary teacher from Chicago,
-        currently based in Chengdu, China. I have spent more than 10 years
-        teaching young learners in China and Southeast Asia, especially
-        multilingual students who are building confidence in English, early
-        literacy, and classroom communication.
-      </p>
-
-      <p>
-        My teaching style is warm, structured, and active. I believe young
-        children need to feel safe and understood before they can take real
-        learning risks, but they also need clear routines, steady expectations,
-        and plenty of chances to practice. In my classroom, I use movement,
-        songs, stories, visuals, games, and hands-on activities to help students
-        stay engaged and build independence.
-      </p>
-
-      <p>
-        A major part of my recent teaching has focused on early literacy and
-        phonics. I enjoy helping children connect sounds to letters, blend CVC
-        words, use decodable reading routines, and grow from “I can’t read this”
-        to “Let me try.” This portfolio shares selected evidence from my teaching
-        practice, Moreland University clinical work, lesson planning, assessment,
-        family communication, and reflection.
-      </p>
+    <section id="qualifications">
+      <h2>Professional Qualifications</h2>
+      <div class="qualification-grid">
+        <div class="detail-card">
+          <h3>Washington, DC Standard Teaching Credential</h3>
+          <p>Early Childhood Education (PreK–3)</p>
+          <p class="muted">OSSE · Issued November 2026 · Valid through November 2030</p>
+        </div>
+        <div class="detail-card">
+          <h3>Moreland University</h3>
+          <p>TEACH-NOW Teacher Preparation Program</p>
+          <p class="muted">Completed 2026 · Supervised clinical practice</p>
+        </div>
+        <div class="detail-card">
+          <h3>Cornell College</h3>
+          <p>Bachelor of Arts in Psychology</p>
+          <p class="muted">2003</p>
+        </div>
+        <div class="detail-card">
+          <h3>Additional Qualifications</h3>
+          <p>Cambridge English TKT, TEFL certification and graduate coursework in child development and coaching.</p>
+        </div>
+      </div>
     </section>
 
     <section id="philosophy">
       <h2>Teaching Philosophy</h2>
-
-      <p>
-        I believe young children learn best in classrooms where they feel safe,
-        known, and gently challenged. My teaching is built around clear routines,
-        warm relationships, movement, language practice, and repeated chances to
-        succeed. For multilingual learners, especially in the early years,
-        confidence grows when students have enough structure to understand what
-        is expected and enough encouragement to keep trying.
-      </p>
-
-      <p>
-        A major part of my work is helping children build strong foundations in
-        language and literacy. I use songs, stories, visuals, phonics routines,
-        CVC blending, decodable reading practice, games, and one-to-one support
-        to make early reading feel possible. I also believe good teaching
-        requires careful noticing. I use observation, student work, informal
-        checks, and family communication to understand what students need next
-        and adjust my instruction with patience, fairness, and care.
-      </p>
+      <p>I believe children learn best when they feel safe, understood and challenged. I want my classroom to be a place where students feel comfortable asking questions, making mistakes and trying again.</p>
+      <p>My approach combines clear routines and expectations with hands-on learning, inquiry, movement and opportunities for students to work together. I believe learning should be accessible to every child while encouraging them to become increasingly independent.</p>
+      <p>I use observations, student work and classroom assessments to understand where students are in their learning and what they need next. Some of the most important decisions a teacher makes come from paying attention to the small things that happen every day in the classroom.</p>
     </section>
 
     <section id="evidence">
-      <h2>Evidence of Practice</h2>
-
-      <p>
-        This portfolio includes selected evidence from my teaching practice,
-        clinical work, lesson planning, assessment, and reflection. I have
-        organized the evidence around the areas that best represent my work with
-        young multilingual learners.
-      </p>
-
-      <div class="artifact">
-        <h3>Early Literacy and Phonics</h3>
-        <p>
-          Lesson examples, routines, and reflections focused on letter-sound
-          knowledge, CVC blending, decodable reading, and early reading
-          confidence.
-        </p>
+      <h2>Areas of Teaching Practice</h2>
+      <div class="practice-grid">
+        <div class="detail-card"><h3>Early Literacy</h3><p>Structured phonics, decoding, reading confidence and language development.</p></div>
+        <div class="detail-card"><h3>Inquiry-Based Learning</h3><p>Grades 1–2 Units of Inquiry, conceptual understanding and interdisciplinary learning using PYP elements.</p></div>
+        <div class="detail-card"><h3>Foundational Mathematics</h3><p>Early mathematics through practical activities, hands-on learning and guided exploration.</p></div>
+        <div class="detail-card"><h3>SEL &amp; Classroom Culture</h3><p>Emotional awareness, self-regulation, positive relationships and consistent routines.</p></div>
+        <div class="detail-card"><h3>Assessment &amp; Differentiation</h3><p>Progress monitoring, instructional adjustments and support for diverse learning needs.</p></div>
+        <div class="detail-card"><h3>Multilingual Learning</h3><p>Language scaffolding, visual supports and meaningful participation across proficiency levels.</p></div>
       </div>
+    </section>
 
-      <div class="artifact">
-        <h3>Assessment and Data-Driven Instruction</h3>
-        <p>
-          Examples of informal checks, student work patterns, class-level data,
-          and how assessment helped me adjust instruction and plan next steps.
-        </p>
+    <section id="featured" class="featured">
+      <p class="eyebrow">Featured classroom case study</p>
+      <h2>Building Early Reading Confidence</h2>
+      <p class="muted">Kindergarten · 16 multilingual learners · 2025–2026</p>
+      <div class="results-grid">
+        <div class="result"><span>CVC decoding accuracy</span><strong>61% → 74%</strong><span>+12.5 percentage points</span></div>
+        <div class="result"><span>CVC word recognition</span><strong>68% → 76%</strong><span>+8.75 percentage points</span></div>
       </div>
+      <figure class="assessment-chart">
+        <svg viewBox="0 0 420 220" role="img" aria-labelledby="chart-title chart-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="chart-title">Kindergarten literacy progress across three classroom assessments</title>
+          <desc id="chart-desc">Decoding: 61.25, 70 and 73.75 percent. Word recognition: 67.5, 75 and 76.25 percent. Vertical scale runs from zero to one hundred percent.</desc>
+          <g stroke="#d9e3e4" stroke-width="1">
+            <path d="M55 16H392 M55 56H392 M55 96H392 M55 136H392 M55 176H392"/>
+          </g>
+          <g fill="#526164" font-size="11" text-anchor="end">
+            <text x="48" y="20">100%</text><text x="48" y="60">75%</text><text x="48" y="100">50%</text><text x="48" y="140">25%</text><text x="48" y="180">0%</text>
+          </g>
+          <path d="M55 16V176H392" stroke="#91a5a8" fill="none"/>
+          <polyline points="76,78 223,64 370,58" fill="none" stroke="#005f73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <polyline points="76,68 223,56 370,54" fill="none" stroke="#a65f28" stroke-width="3" stroke-dasharray="7 4" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="#005f73"><circle cx="76" cy="78" r="4"/><circle cx="223" cy="64" r="4"/><circle cx="370" cy="58" r="4"/></g>
+          <g fill="#a65f28"><rect x="72" y="64" width="8" height="8"/><rect x="219" y="52" width="8" height="8"/><rect x="366" y="50" width="8" height="8"/></g>
+          <g fill="#526164" font-size="11" text-anchor="middle"><text x="76" y="195">Initial</text><text x="223" y="195">Second</text><text x="370" y="195">Final</text></g>
+        </svg>
+        <figcaption><span class="legend decoding">CVC decoding</span><span class="legend recognition">Word recognition</span></figcaption>
+      </figure>
+      <p>Through structured phonics instruction, individual reading checks and regular assessment, I tracked student progress and adjusted subsequent lessons to support more independent reading. The results showed that connected sentence reading still needed more guided practice.</p>
+      <p class="small-note">Growth calculated from unrounded classroom assessment scores. These are classroom assessments, not standardized test results.</p>
+      <a class="button" href="evidence.html">Explore Teaching Evidence</a>
+    </section>
 
-      <div class="artifact">
-        <h3>Differentiation for Multilingual Learners</h3>
-        <p>
-          Evidence of visual supports, modeling, movement, language scaffolds,
-          one-to-one support, and classroom routines that help students with
-          different language levels participate successfully.
-        </p>
-      </div>
-
-      <div class="artifact">
-        <h3>Classroom Culture and SEL</h3>
-        <p>
-          Examples of routines, emotional regulation strategies, movement-based
-          learning, and relationship-building practices that support young
-          learners’ confidence and self-control.
-        </p>
-      </div>
-
-      <p>
-        <a href="evidence.html">View detailed evidence of practice</a>
-      </p>
+    <section id="experience">
+      <h2>Teaching &amp; Leadership Experience</h2>
+      <p>My experience includes classroom teaching, curriculum planning, mentoring teachers and academic leadership.</p>
+      <ol class="timeline">
+        <li><span class="date">2025–2026</span><div><h3>Kindergarten Homeroom Teacher</h3><p>American Eagle Institute / Yiguo Kindergarten · Chengdu, China</p></div></li>
+        <li><span class="date">2024–2025</span><div><h3>Kindergarten ESL Teacher</h3><p>Golden Apple Kindergarten · Chengdu, China</p></div></li>
+        <li><span class="date">2023–2024</span><div><h3>Grades 1–2 Inquiry &amp; ESL Teacher</h3><p>Kunming Concord College of Sino-Canada · Kunming, China</p></div></li>
+        <li><span class="date">2017–2023</span><div><h3>Senior Teacher</h3><p>EF English First · Shenzhen, China</p></div></li>
+        <li><span class="date">2016–2017</span><div><h3>Director of Studies / Senior Teacher</h3><p>EF Eduka Group · Surabaya, Indonesia</p></div></li>
+        <li><span class="date">2014–2016</span><div><h3>ESL Teacher</h3><p>EF English First · Shenzhen, China</p></div></li>
+      </ol>
     </section>
 
     <section id="resume">
       <h2>Resume</h2>
-
-      <p>
-        My Spring 2027 teaching resume includes my Washington, DC teaching credential
-        (PreK–3), completed Moreland University teacher preparation, kindergarten
-        homeroom and Grades 1–2 inquiry-based teaching experience, and more than
-        10 years of international teaching experience in China and Indonesia.
-      </p>
-
-      <p>
-        <a
-          href="Michael_Murillo_China_Primary_Resume_2027.pdf"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          View Spring 2027 teaching resume (PDF)
-        </a>
-      </p>
+      <p>View my full employment history, qualifications and teaching experience in my two-page Spring 2027 resume.</p>
+      <a class="button secondary" href="Michael_Murillo_China_Primary_Resume_2027.pdf" target="_blank" rel="noopener noreferrer">View Spring 2027 Resume (PDF)</a>
     </section>
 
     <section id="contact">
-      <h2>Contact</h2>
-
-      <p>
-        I am currently based in Chengdu, China, and am open to early years,
-        kindergarten, primary homeroom, and EAL/ESL teaching opportunities in
-        international school settings.
-      </p>
-
-      <p>
-        Email:
-        <a href="mailto:mikemurillo.edu@icloud.com">
-          mikemurillo.edu@icloud.com
-        </a>
-      </p>
-
-      <p>
-        Additional materials, references, and privacy-protected teaching evidence
-        are available upon request.
-      </p>
+      <h2>Get in Touch</h2>
+      <p>I am currently in Chicago and will be returning to China for the Spring 2027 semester. I am interested in kindergarten and primary homeroom opportunities in international and bilingual school settings.</p>
+      <p>Please feel free to contact me to discuss teaching opportunities. Professional references, credential verification and additional teaching materials are available upon request.</p>
+      <p>Email: <a href="mailto:mikemurillo.edu@icloud.com">mikemurillo.edu@icloud.com</a></p>
     </section>
 
-    <section id="privacy">
+    <section id="privacy" class="privacy">
       <h2>Student Privacy</h2>
-
-      <p>
-        Student names, faces, and identifying details have been removed or
-        changed to protect student privacy. Full classroom videos are not posted
-        publicly. When appropriate, selected teaching evidence may be discussed
-        privately with hiring teams in a privacy-conscious format.
-      </p>
+      <p>Public teaching evidence is selected to protect student privacy. Student names, faces and identifying details are not included. Full classroom videos are not posted publicly. Additional evidence may be discussed privately with hiring teams when appropriate and subject to applicable permissions.</p>
     </section>
 
-    <footer>
-      <p>© 2026 Mike Murillo</p>
-    </footer>
+    <footer><p>© 2026 Mike Murillo</p></footer>
   </main>
 </body>
 </html>
