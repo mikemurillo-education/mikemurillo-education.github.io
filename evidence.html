@@ -8,7 +8,7 @@
 
   <meta
     name="description"
-    content="Evidence of practice from Mike Murillo's teaching portfolio, including early literacy, phonics, assessment-informed instruction, multilingual learner support, SEL, routines, and family communication."
+    content="Classroom evidence from Mike Murillo's kindergarten and primary teaching: literacy assessment, inquiry, social-emotional learning, differentiation, mathematics, family communication and teacher mentoring."
   />
 
   <style>
@@ -279,10 +279,60 @@
         padding: 24px;
       }
     }
+  
+    .page-hero p:not(.eyebrow) { max-width: 850px; }
+    .jump-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .jump-links a { padding: 7px 12px; border: 1px solid #c4d8da; border-radius: 999px; font-size: .9rem; text-decoration: none; }
+    .jump-links a:hover { background: var(--accent-soft); text-decoration: underline; }
+    section[id] { scroll-margin-top: 95px; }
+    section h2 { margin-bottom: 12px; line-height: 1.25; }
+    section h3 { margin-bottom: 8px; }
+    .stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); text-align: center; border: 1px solid #d6e4e5; border-radius: 12px; padding: 14px 5px; margin: 24px 0; }
+    .stats div { padding: 5px 10px; }
+    .stats div + div { border-left: 1px solid #d6e4e5; }
+    .stats strong { display: block; font-size: clamp(1.5rem,4vw,2.2rem); color: var(--accent); line-height: 1.2; }
+    .stats span { display: block; font-size: .88rem; margin-top: 5px; }
+    .two-grid, .results-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin: 16px 0; }
+    .detail-card { border: 1px solid var(--border); padding: 18px; border-radius: 10px; min-width: 0; }
+    .detail-card h3 { font-size: 1.1rem; }
+    .detail-card p { margin: 0; }
+    .detail-card p + p { margin-top: 12px; }
+    .detail-card .eyebrow { margin-bottom: 6px; }
+    .result { background: #eef5f5; border-radius: 10px; padding: 16px; }
+    .result span { display: block; font-size: .9rem; }
+    .result strong { display: block; font-size: clamp(1.15rem,3vw,1.9rem); color: var(--accent); margin: 4px 0; line-height: 1.35; }
+    .metric { display: block; font-size: 1.65rem; color: var(--accent); margin-bottom: 4px; }
+    .assessment-chart, .routine-figure { margin: 20px auto; max-width: 600px; }
+    .assessment-chart svg, .routine-figure svg { width: 100%; height: auto; display: block; }
+    .routine-figure { max-width: 490px; background: #f4f8f8; border-radius: 12px; padding: 15px; }
+    figcaption { font-size: .85rem; color: #526164; }
+    .assessment-chart figcaption { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+    .legend::before { content: ""; display: inline-block; width: 22px; margin-right: 6px; vertical-align: middle; border-top: 3px solid #005f73; }
+    .legend.recognition::before { border-top: 3px dashed #a65f28; }
+    .data-table { min-width: 510px; }
+    .data-table tbody th { background: #f4f8f8; color: var(--text); }
+    .small-note { font-size: .86rem; color: var(--muted); }
+    .reflection { border-left: 4px solid var(--accent); background: #f1f5f6; border-radius: 8px; padding: 18px; margin-top: 20px; }
+    .reflection p:last-child { margin-bottom: 0; }
+    .sel-example { display: flex; align-items: center; gap: 24px; border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+    .sel-example svg { flex: 0 0 65px; width: 65px; height: auto; }
+    .sel-example p:last-child { margin-bottom: 0; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .button.secondary { background: transparent; color: var(--accent); }
+    .button.secondary:hover { background: var(--accent-soft); color: var(--accent-dark); }
+    .back-link { margin-top: 8px; }
+    a:focus-visible, [tabindex]:focus-visible { outline: 3px solid #a65f28; outline-offset: 4px; }
+    .skip-link { position: absolute; top: -100px; left: 10px; background: #fff; padding: 10px; z-index: 1100; }
+    .skip-link:focus { top: 8px; }
+    @media (max-width: 760px) { section[id] { scroll-margin-top: 140px; } .stats span { font-size: .78rem; } .stats div { padding: 4px 6px; } .jump-links { gap: 6px; } }
+    @media (max-width: 480px) { .two-grid, .results-grid { grid-template-columns: 1fr; } .detail-card, .result { padding: 14px; } .sel-example { gap: 15px; padding: 12px; } .sel-example svg { flex-basis: 48px; width: 48px; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
   </style>
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
   <nav class="site-nav" aria-label="Main navigation">
     <div class="nav-inner">
       <div class="brand">
@@ -292,415 +342,168 @@
 
       <div class="nav-links">
         <a href="index.html">Home</a>
-        <a class="active" href="evidence.html">Evidence of Practice</a>
+        <a class="active" href="evidence.html" aria-current="page">Evidence of Practice</a>
         <a href="index.html#resume">Resume</a>
         <a href="index.html#contact">Contact</a>
       </div>
     </div>
   </nav>
 
-  <main class="page-wrap">
+  <main class="page-wrap" id="main">
     <header class="page-hero">
-      <p class="eyebrow">Teaching Evidence • Reflection • Student Growth</p>
-
+      <p class="eyebrow">Teaching Evidence · Reflection · Student Growth</p>
       <h1>Evidence of Practice</h1>
-
-      <p class="hero-text">
-        Selected evidence from my early years teaching, multilingual learning,
-        literacy instruction, assessment practice, family communication, and
-        Moreland University clinical work.
-      </p>
+      <p class="hero-text">One of the things I enjoy most about teaching is figuring out what works, what doesn't, and what I can do differently the next time.</p>
+      <p>Here are a few examples from my classrooms in China, along with some of the lessons I've learned as a teacher. Teaching is a constant learning process, for the teacher as much as for the students.</p>
+      <nav class="jump-links" aria-label="On this page">
+        <a href="#literacy">Literacy &amp; assessment</a><a href="#inquiry">Primary inquiry</a><a href="#sel">Classroom culture &amp; SEL</a><a href="#inclusion">Differentiation</a><a href="#math">Mathematics</a><a href="#families">Families</a><a href="#collaboration">Teacher mentoring</a>
+      </nav>
     </header>
 
-    <section>
-      <h2>Overview</h2>
-
-      <p class="intro">
-        This page shares selected evidence from my teaching practice and
-        Moreland University clinical work. I chose artifacts that show how I
-        plan, teach, assess, reflect, and adjust instruction for young
-        multilingual learners.
-      </p>
-
-      <p>
-        The focus is not to show every assignment I completed. Instead, I want
-        this page to show the parts of my teaching that matter most in the
-        classroom: early literacy, language development, routines, assessment,
-        family communication, and helping young children build confidence step
-        by step.
-      </p>
-    </section>
-
-    <section>
-      <h2>Teaching Evidence Areas</h2>
-
-      <div class="artifact">
-        <h3>Early Literacy and Phonics</h3>
-
-        <div>
-          <span class="tag">Phonics</span>
-          <span class="tag">CVC Blending</span>
-          <span class="tag">Decodable Reading</span>
-          <span class="tag">Early Years</span>
-        </div>
-
-        <p>
-          A major part of my recent teaching has focused on helping kindergarten
-          students build early reading confidence. In my classroom, this often
-          includes letter-sound review, oral blending, shoulder-elbow-wrist
-          tapping, CVC word practice, decodable sentences, movement-based games,
-          and short one-to-one checks.
-        </p>
-
-        <p>
-          I want early reading to feel possible for students. For young
-          multilingual learners, that means giving them clear routines, repeated
-          practice, and enough encouragement to keep trying when blending feels
-          difficult. The goal is not only for students to read a word once, but
-          to understand the routine well enough that they can use it again with
-          more independence.
-        </p>
-
-        <div class="takeaway">
-          <strong>What this shows:</strong> I can teach early literacy through
-          clear routines, movement, repetition, and responsive support for young
-          multilingual learners.
-        </div>
+    <section id="literacy" class="featured-artifact">
+      <p class="eyebrow">Classroom case study · Kindergarten · Chengdu · 2025–2026</p>
+      <h2>From Sounds to Sentences</h2>
+      <p>Learning to read in a second language can be a big challenge for a five-year-old. I wanted my students to develop a routine they could use when they came across a word they didn't know, rather than always looking to me for the answer.</p>
+      <div class="stats">
+        <div><strong>16</strong><span>Multilingual learners</span></div>
+        <div><strong>3</strong><span>Assessment collections</span></div>
+        <div><strong>+12.5</strong><span>Percentage points in decoding</span></div>
       </div>
-
-      <div class="artifact">
-        <h3>Assessment-Informed Instruction</h3>
-
-        <div>
-          <span class="tag">Assessment</span>
-          <span class="tag">Progress Monitoring</span>
-          <span class="tag">Instructional Adjustment</span>
-        </div>
-
-        <p>
-          I use assessment to understand what students are ready for next. In
-          early years classrooms, that often means watching carefully, listening
-          to how students respond, checking workbooks, doing quick one-to-one
-          reading checks, and noticing patterns across the class.
-        </p>
-
-        <p>
-          In this assessment cycle, I tracked a class of 16 multilingual
-          kindergarten learners across three collection points. The focus areas
-          were CVC decoding, CVC word recognition, and collaborative problem
-          solving during partner work. The data showed growth across all three
-          areas, but it also helped me see where students still needed more
-          support. That balance matters to me because assessment should not only
-          confirm what went well; it should help me plan what students need next.
-        </p>
-
-        <div class="data-table-wrapper">
-          <table class="data-table">
-            <caption>
-              Kindergarten CVC decoding, word recognition, and partner-work
-              growth across three data collections.
-            </caption>
-
-            <thead>
-              <tr>
-                <th>Assessment Focus</th>
-                <th>Data Collection 1</th>
-                <th>Data Collection 2</th>
-                <th>Data Collection 3</th>
-                <th>Growth</th>
-              </tr>
-            </thead>
-
-            <tbody>
-              <tr>
-                <td>CVC Decoding</td>
-                <td>61.25%</td>
-                <td>70.00%</td>
-                <td>73.75%</td>
-                <td>+12.5 percentage points</td>
-              </tr>
-
-              <tr>
-                <td>CVC Word Recognition</td>
-                <td>67.50%</td>
-                <td>75.00%</td>
-                <td>76.25%</td>
-                <td>+8.75 percentage points</td>
-              </tr>
-
-              <tr>
-                <td>Collaborative Problem Solving During Partner Work</td>
-                <td>2.19 / 4</td>
-                <td>2.56 / 4</td>
-                <td>2.63 / 4</td>
-                <td>+0.44 on a 4-point scale</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <p>
-          By the final data collection, 12 out of 16 students reached 80% or
-          higher in CVC decoding, 11 out of 16 reached 80% or higher in CVC word
-          recognition, and 10 out of 16 scored 3 or higher in collaborative
-          problem solving. At the same time, the data reminded me that some
-          students still needed more guided practice, especially when moving
-          from isolated CVC skills into more connected or independent reading
-          tasks.
-        </p>
-
-        <p>
-          This helped me see that students were making real progress, but that
-          my next lessons still needed to include more guided blending, decodable
-          sentence practice, and opportunities for students to use the routine
-          with increasing independence. It also reminded me that partner work
-          needs to be taught and practiced intentionally, especially with young
-          learners who are still developing language, confidence, and
-          self-regulation.
-        </p>
-
-        <p>
-          In the short /o/ performance task, students identified beginning,
-          middle, and ending sounds, blended short /o/ words, and attempted a
-          short decodable sentence. The results helped me see that many students
-          were stronger with isolated sound work than with connected sentence
-          reading, so my next steps needed to include more practice with
-          connected reading, not just individual words.
-        </p>
-
-        <div class="takeaway">
-          <strong>What this shows:</strong> I use assessment as a practical
-          teaching tool, not just a grade. I look for patterns, identify what
-          students need next, and adjust instruction from there.
-        </div>
+      <h3>How we practiced</h3>
+      <p>Our lessons included letter-sound review, oral blending, shoulder-elbow-wrist tapping, CVC (consonant-vowel-consonant) words, decodable sentences, games and individual reading checks. We practiced the same skills in different ways to keep the children involved and give them plenty of chances to try.</p>
+      <figure class="routine-figure">
+        <svg viewBox="0 0 390 240" role="img" aria-labelledby="phonics-title phonics-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="phonics-title">Shoulder-elbow-wrist phonics routine using the word cat</title>
+          <desc id="phonics-desc">Tap the shoulder for the sound k, elbow for short a, and wrist for t. Then blend the three sounds to read cat.</desc>
+          <circle cx="57" cy="48" r="22" fill="#dce9ea" stroke="#005f73" stroke-width="2"/>
+          <path d="M57 77 V153 M57 153 L30 200 M57 153 L86 200 M57 86 L28 131" stroke="#73989e" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <path d="M72 83 L172 126 L299 126" stroke="#73989e" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <g stroke="#005f73" stroke-width="1.5" stroke-dasharray="4 3" fill="none"><path d="M76 72 L100 48"/><path d="M172 114V74"/><path d="M299 114V74"/></g>
+          <g fill="#005f73" stroke="#fff" stroke-width="2"><circle cx="76" cy="83" r="10"/><circle cx="172" cy="126" r="10"/><circle cx="299" cy="126" r="10"/></g>
+          <g fill="#005f73" font-size="23" font-weight="bold" text-anchor="middle"><text x="112" y="25">/k/</text><text x="172" y="43">/ă/</text><text x="299" y="43">/t/</text></g>
+          <g fill="#45595c" font-size="13" text-anchor="middle"><text x="112" y="42">Shoulder</text><text x="172" y="61">Elbow</text><text x="299" y="61">Wrist</text></g>
+          <path d="M106 158H298 M290 151L299 158L290 165" stroke="#005f73" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <text x="202" y="184" fill="#45595c" font-size="14" text-anchor="middle">Blend the sounds together</text>
+          <text x="202" y="219" fill="#005f73" font-size="32" font-weight="bold" text-anchor="middle">cat</text>
+        </svg>
+        <figcaption>Illustrated example of the tapping routine I used in class. Tap each sound, then blend them together. The word <em>cat</em> is an illustrative example, not a recorded assessment item.</figcaption>
+      </figure>
+      <h3>What I assessed</h3>
+      <p>In my short /o/ performance task, students identified beginning, middle and ending sounds, blended words and attempted a decodable sentence in a one-to-one reader conference. Across three assessment collections, I tracked CVC decoding, word recognition and collaborative problem solving during partner work.</p>
+      <h3>What the results told me</h3>
+      <div class="results-grid">
+        <div class="result"><span>CVC decoding</span><strong>61.25% → 73.75%</strong><span>+12.5 percentage points</span></div>
+        <div class="result"><span>CVC word recognition</span><strong>67.50% → 76.25%</strong><span>+8.75 percentage points</span></div>
       </div>
-
-      <div class="artifact">
-        <h3>Differentiation for Multilingual Learners</h3>
-
-        <div>
-          <span class="tag">EAL/ESL</span>
-          <span class="tag">Visual Supports</span>
-          <span class="tag">Scaffolding</span>
-          <span class="tag">Inclusive Practice</span>
-        </div>
-
-        <p>
-          My students often come into lessons with different English levels,
-          confidence levels, attention needs, and developmental readiness. I use
-          visuals, modeling, simplified language, movement, wait time, partner
-          support, repeated routines, and one-to-one check-ins to help students
-          participate successfully.
-        </p>
-
-        <p>
-          In my classroom, scaffolding is a way to help every student find a
-          path into the lesson. For example, if I give students a simple sentence
-          frame like “I like ___” with picture choices on the interactive
-          whiteboard, even quieter students can join in with more confidence.
-          Those supports reduce the fear of making mistakes and give students a
-          clearer way to participate.
-        </p>
-
-        <p>
-          I also believe students’ home language can be a helpful resource, not
-          something that has to disappear from the room. Sometimes students need
-          to brainstorm in Chinese, hear a quick translation, or connect a new
-          English word to something they already understand. When students feel
-          safe and respected, they are usually more willing to take risks with
-          English.
-        </p>
-
-        <div class="takeaway">
-          <strong>What this shows:</strong> I support multilingual learners by
-          making language visible, usable, and less intimidating, while still
-          helping students grow toward more independent English use.
-        </div>
+      <figure class="assessment-chart">
+        <svg viewBox="0 0 420 210" role="img" aria-labelledby="chart-title chart-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="chart-title">Kindergarten literacy growth across three classroom assessments</title>
+          <desc id="chart-desc">Decoding: 61.25, 70 and 73.75 percent. Word recognition: 67.5, 75 and 76.25 percent. Vertical scale zero to one hundred percent.</desc>
+          <g stroke="#d9e3e4" stroke-width="1"><path d="M55 16H392 M55 56H392 M55 96H392 M55 136H392 M55 176H392"/></g>
+          <g fill="#526164" font-size="11" text-anchor="end"><text x="48" y="20">100%</text><text x="48" y="60">75%</text><text x="48" y="100">50%</text><text x="48" y="140">25%</text><text x="48" y="180">0%</text></g>
+          <path d="M55 16V176H392" stroke="#91a5a8" fill="none"/>
+          <polyline points="76,78 223,64 370,58" fill="none" stroke="#005f73" stroke-width="3"/>
+          <polyline points="76,68 223,56 370,54" fill="none" stroke="#a65f28" stroke-width="3" stroke-dasharray="7 4"/>
+          <g fill="#005f73"><circle cx="76" cy="78" r="4"/><circle cx="223" cy="64" r="4"/><circle cx="370" cy="58" r="4"/></g>
+          <g fill="#a65f28"><rect x="72" y="64" width="8" height="8"/><rect x="219" y="52" width="8" height="8"/><rect x="366" y="50" width="8" height="8"/></g>
+          <g fill="#526164" font-size="11" text-anchor="middle"><text x="76" y="195">Initial</text><text x="223" y="195">Second</text><text x="370" y="195">Final</text></g>
+        </svg>
+        <figcaption><span class="legend">CVC decoding</span><span class="legend recognition">Word recognition</span></figcaption>
+      </figure>
+      <div class="results-grid">
+        <div class="detail-card"><strong class="metric">12 of 16</strong><p>Reached at least 80% in decoding</p></div>
+        <div class="detail-card"><strong class="metric">11 of 16</strong><p>Reached at least 80% in word recognition</p></div>
       </div>
-
-      <div class="artifact">
-        <h3>Academic Vocabulary and Language Development</h3>
-
-        <div>
-          <span class="tag">Vocabulary</span>
-          <span class="tag">Language Development</span>
-          <span class="tag">Concept Checking</span>
-        </div>
-
-        <p>
-          Young English learners need vocabulary to be clear, visible, and
-          connected to real use. Words like “predict” or “compare” can be
-          difficult if they are only explained once, so I pre-teach important
-          words with visuals and then bring them back through stories,
-          questions, classroom routines, and activities.
-        </p>
-
-        <p>
-          I also use concept-checking questions and simple student responses to
-          see whether students really understand the word, not just whether they
-          can repeat it. For kindergarten students, language growth happens
-          through repeated exposure, meaningful practice, and many small chances
-          to use words in context.
-        </p>
-
-        <div class="takeaway">
-          <strong>What this shows:</strong> I teach vocabulary as part of real
-          classroom communication, not as isolated word lists.
-        </div>
+      <div class="data-table-wrapper" tabindex="0" role="region" aria-label="Classroom assessment results">
+        <table class="data-table">
+          <caption>Classroom assessment results across three collections</caption>
+          <thead><tr><th scope="col">Assessment</th><th scope="col">Initial</th><th scope="col">Second</th><th scope="col">Final</th><th scope="col">Growth</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">CVC decoding</th><td>61.25%</td><td>70.00%</td><td>73.75%</td><td>+12.5 pp</td></tr>
+            <tr><th scope="row">CVC word recognition</th><td>67.50%</td><td>75.00%</td><td>76.25%</td><td>+8.75 pp</td></tr>
+            <tr><th scope="row">Collaborative problem solving</th><td>2.19/4</td><td>2.56/4</td><td>2.63/4</td><td>+0.44</td></tr>
+          </tbody>
+        </table>
       </div>
-
-      <div class="artifact">
-        <h3>Classroom Culture, SEL, and Routines</h3>
-
-        <div>
-          <span class="tag">SEL</span>
-          <span class="tag">Classroom Routines</span>
-          <span class="tag">Self-Regulation</span>
-        </div>
-
-        <p>
-          Young learners need a classroom that feels caring, predictable, and
-          active. I use songs, movement, visual routines, calm-down strategies,
-          breathing resets, and consistent expectations to help students stay
-          engaged and regulate their emotions.
-        </p>
-
-        <p>
-          In my classroom, warmth and structure work together. I want students
-          to feel safe, but I also want them to understand the routines well
-          enough to participate with confidence. When students are upset,
-          distracted, or unsure, I try to help them reset and return to the
-          learning instead of treating the behavior as the whole story.
-        </p>
-
-        <div class="takeaway">
-          <strong>What this shows:</strong> I build classroom culture through
-          relationships, routines, and calm support, not only through rules or
-          behavior correction.
-        </div>
-      </div>
-
-      <div class="artifact">
-        <h3>Planning and Inquiry-Based Learning</h3>
-
-        <div>
-          <span class="tag">Planning</span>
-          <span class="tag">PYP-Informed</span>
-          <span class="tag">Interdisciplinary Learning</span>
-        </div>
-
-        <p>
-          My planning often connects literacy, vocabulary, movement, stories,
-          science, social-emotional learning, and hands-on activities. I try to
-          make lessons developmentally appropriate while still giving students
-          meaningful language and ideas to work with.
-        </p>
-
-        <p>
-          In my teaching, inquiry does not always mean a big project or a
-          complicated activity. With young learners, it can begin with a
-          question, a story, a picture, a science idea, or a problem students can
-          talk about and explore. I try to connect those moments back to
-          language, confidence, and participation.
-        </p>
-
-        <div class="takeaway">
-          <strong>What this shows:</strong> I can plan lessons that connect
-          language, content, movement, and curiosity in ways that fit young
-          learners.
-        </div>
-      </div>
-
-      <div class="artifact">
-        <h3>Family Communication</h3>
-
-        <div>
-          <span class="tag">Parent Communication</span>
-          <span class="tag">Feedback</span>
-          <span class="tag">Student Growth</span>
-        </div>
-
-        <p>
-          I believe family communication should be clear, specific, and
-          encouraging. Parents should know what their child is learning, what
-          progress I am seeing, and what they can practice at home without
-          feeling overwhelmed.
-        </p>
-
-        <p>
-          In my parent communication, I try to describe the child’s actual
-          learning behavior. For example, instead of only saying that a student
-          is “doing well,” I might explain that the student knows letter sounds
-          but needs more practice blending them smoothly, or that sentence
-          reading is still harder than word reading. This helps families
-          understand the next step in a practical way.
-        </p>
-
-        <div class="takeaway">
-          <strong>What this shows:</strong> I communicate with families in a way
-          that is warm, specific, and connected to real student growth.
-        </div>
+      <p class="small-note">Classroom assessment scores, not standardized test results. Growth is expressed in percentage points (pp) or on a four-point scale.</p>
+      <p>Partner work also improved: 10 of the 16 students scored at least 3 out of 4 in collaborative problem solving by the final collection.</p>
+      <div class="reflection">
+        <h3>What I learned</h3>
+        <p>I was pleased with the progress, but recognizing a word on its own and reading it in a sentence are two different things. Many of my students were more comfortable with isolated sounds and words than with connected reading.</p>
+        <p>That helped me decide what to work on next: more guided blending, more decodable sentence practice and more opportunities for students to read independently. It also reminded me that knowing how to work with a partner is a skill we need to teach, not something we can simply expect young children to know.</p>
       </div>
     </section>
 
-    <section class="featured-artifact">
-      <h2>Featured Artifact: CVC Performance Assessment Case Study</h2>
-
-      <p>
-        One of my strongest artifacts is a short /o/ CVC performance assessment
-        from my kindergarten class. Students practiced short /o/ words through
-        daily routines and then completed a one-to-one reader conference. The
-        task focused on phoneme identification, blending and decoding, word
-        accuracy, and sentence reading.
-      </p>
-
-      <p>
-        This artifact shows a full teaching cycle. I planned a short literacy
-        sequence, taught the routine through daily practice, assessed students
-        one-to-one, looked for class patterns, and used those patterns to plan
-        next steps. Across the three data collections, the class average
-        improved in all three assessment focus areas.
-      </p>
-
-      <p>
-        CVC decoding increased from 61.25% to 73.75%, CVC word recognition
-        increased from 67.50% to 76.25%, and collaborative problem solving
-        improved from 2.19 to 2.63 on a 4-point scale. The results showed
-        progress, but they also reminded me that connected reading, independent
-        use of the routine, and purposeful partner work still needed more
-        support.
-      </p>
-
-      <p>
-        Full classroom videos are not posted publicly to protect student
-        privacy. Clinical teaching video evidence can be discussed privately
-        with hiring teams when appropriate.
-      </p>
-
-      <div class="note">
-        <strong>Privacy note:</strong> Student names, faces, and identifying
-        details are removed or changed in public portfolio materials.
+    <section id="inquiry">
+      <p class="eyebrow">Primary · Kunming · 2023–2024</p>
+      <h2>Inquiry-Based Learning</h2>
+      <p>I enjoy starting with a question that children can relate to and giving them room to explore it. During my time teaching Grades 1–2 Units of Inquiry, I used PYP elements such as concept-based questions, Approaches to Learning, learner profile reflection and formative assessment.</p>
+      <div class="two-grid">
+        <article class="detail-card">
+          <p class="eyebrow">Grade 1</p><h3>Understanding Our Emotions</h3>
+          <p>I designed and taught a unit on emotional intelligence, focused on helping students recognize, understand and manage their emotions.</p>
+          <p>It gave us a way to connect language learning with something children experience every day: their own feelings and how they respond to them.</p>
+        </article>
+        <article class="detail-card">
+          <p class="eyebrow">Grade 2</p><h3>Sustainable Living</h3>
+          <p>I planned and taught a unit that connected language, science, discussion and practical decisions about sustainable living.</p>
+          <p>I like the opportunity that inquiry gives children to connect what they are learning in class with the world around them.</p>
+        </article>
       </div>
+      <p class="small-note">These are summaries of units I taught, rather than reproductions of the original unit plans.</p>
     </section>
 
-    <section>
-      <h2>Next Artifact to Add</h2>
-
-      <p>
-        The next public-safe artifact I plan to add is either a recreated CVC
-        phonics routine sample or an anonymized assessment summary. This will
-        give hiring teams a concrete example of my teaching materials while
-        still protecting student privacy.
-      </p>
-
-      <p>
-        <a class="button" href="index.html">Return to Home</a>
-      </p>
+    <section id="sel">
+      <h2>Classroom Culture &amp; Social-Emotional Learning</h2>
+      <p>Young children are still learning how to understand their emotions, and sometimes they need a little help before they're ready to learn.</p>
+      <p>In my kindergarten classroom, I introduced a traffic-light emotional check-in along with simple breathing exercises and calming routines. I wanted students to become more aware of how they were feeling and gradually develop strategies they could use themselves.</p>
+      <div class="sel-example">
+        <svg viewBox="0 0 80 220" role="img" aria-label="Traffic light with red, yellow and green lights" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="4" width="72" height="212" rx="16" fill="#303536"/>
+          <circle cx="40" cy="43" r="25" fill="#df655d"/><circle cx="40" cy="110" r="25" fill="#efc143"/><circle cx="40" cy="177" r="25" fill="#61b477"/>
+        </svg>
+        <div><h3>Recognize, regulate, re-engage</h3><p>Notice how you're feeling, use a calming strategy, and return to learning when you're ready.</p><p class="small-note">Conceptual illustration of the check-in and calming routines, not the original classroom display or its exact color labels.</p></div>
+      </div>
+      <p>For me, classroom management is also an opportunity to teach. Helping a child work through frustration or learn how to cooperate with a classmate is an important part of their education. I like a classroom where we can have fun together and still have clear routines and expectations.</p>
     </section>
 
-    <footer>
-      <p>© 2026 Mike Murillo</p>
-    </footer>
+    <section id="inclusion">
+      <h2>Differentiation &amp; Multilingual Learning</h2>
+      <p>Not every child needs the same kind of help. In my classrooms, I've worked with children at different stages of language development, as well as children with different attention and learning needs, including ADHD and autism.</p>
+      <div class="two-grid">
+        <div class="detail-card"><h3>Making language accessible</h3><p>I use pictures, modeling, movement, sentence frames and repeated practice. For example, a simple frame like “I like ___” with picture choices gives a quieter student a way to join the conversation.</p></div>
+        <div class="detail-card"><h3>Making learning manageable</h3><p>I've used reduced distractions, flexible pacing, visual routines, individual support and extra wait time to help children participate at their own level.</p></div>
+        <div class="detail-card"><h3>Checking understanding</h3><p>When teaching words such as “predict” or “compare,” I use examples, visuals and questions to see if students understand the idea, rather than simply repeat the word.</p></div>
+        <div class="detail-card"><h3>Valuing home languages</h3><p>Sometimes a child needs to brainstorm in Chinese or connect an English word to something they already know. I see home language as a useful resource while children build confidence in English.</p></div>
+      </div>
+      <p>My goal is to give children the support they need to participate, then gradually help them do more on their own.</p>
+    </section>
+
+    <section id="math">
+      <h2>Foundational Mathematics</h2>
+      <p>As a kindergarten homeroom teacher, I planned and taught foundational mathematics alongside literacy, thematic learning, SEL and PE. I aim to make early mathematics practical and developmentally appropriate through hands-on activities, guided exploration and opportunities to talk about ideas.</p>
+      <p>With multilingual learners, I also pay attention to the language needed to understand a task. Observations, workbook reviews and individual checks help me decide when students need another example, more practice or a different approach.</p>
+    </section>
+
+    <section id="families">
+      <h2>Working with Families</h2>
+      <p>In my most recent kindergarten role, I communicated with families each week. I try to give parents something more useful than just saying their child is doing well.</p>
+      <p>For example, if a child knows the letter sounds but has trouble blending them, I can explain what the child is already able to do and suggest a manageable next step for practice at home. I want parents to feel included in the learning process without overwhelming them.</p>
+    </section>
+
+    <section id="collaboration">
+      <h2>Learning Alongside Other Teachers</h2>
+      <p>Some of my most valuable experiences as a teacher have also come from working with other teachers. As a Senior Teacher in Shenzhen and a Director of Studies in Indonesia, I helped colleagues with lesson planning, classroom management, curriculum development and instructional delivery.</p>
+      <p>My work included model lessons, classroom observations, onboarding new teachers and practical feedback. I enjoy sharing ideas with colleagues, and I appreciate the opportunity to learn from their experience as well.</p>
+    </section>
+
+    <section id="additional">
+      <h2>Additional Teaching Evidence</h2>
+      <p>These examples are a selection of my teaching practice and Moreland University clinical work. Professional references and additional teaching materials can be discussed with hiring teams when appropriate.</p>
+      <p class="small-note"><strong>Student privacy:</strong> The assessment results are class-level summaries. No identifiable student work, student photographs or full classroom videos are posted here. Any additional sharing is subject to appropriate permissions.</p>
+      <div class="actions"><a class="button" href="Michael_Murillo_China_Primary_Resume_2027.pdf" target="_blank" rel="noopener noreferrer">View Resume (PDF)</a><a class="button secondary" href="index.html#contact">Get in Touch</a><a class="back-link" href="index.html">Return to Home</a></div>
+    </section>
+    <footer><p>© 2026 Mike Murillo</p></footer>
   </main>
 </body>
 </html>
